@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FunShala — Summer Camp</title>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR (white so logo blends) -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="logo-wrap">
+        <!-- Put logo with transparent background so it blends with white navbar -->
+        <img src="logo.jpg" alt="FunShala logo" class="logo">
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <i class="fa fa-bars"></i>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <ul>
+          <li><a href="#home"><i class="fa-solid fa-house"></i> Home</a></li>
+          <li><a href="#about"><i class="fa-solid fa-info-circle"></i> About</a></li>
+          <li><a href="#why"><i class="fa-solid fa-question"></i> Why Choose Us</a></li>
+          <li><a href="#activities"><i class="fa-solid fa-paint-brush"></i>Testimonials</a></li>
+          <li><a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO (4-image carousel background + animated doodles) -->
+  <section id="home" class="hero">
+    <!-- carousel images (absolute stacked) -->
+    <div class="hero-slides">
+      <img src="e.png" class="hero-slide active" alt="Kids playing 1">
+      <img src="f.png" class="hero-slide" alt="Kids playing 2">
+      <img src="e.png" class="hero-slide" alt="Kids playing 3">
+      <img src="f.png" class="hero-slide" alt="Kids playing 4">
+    </div>
+
+
+    <!-- hero content -->
+    <div class="hero-content">
+      <h1>Adventure Awaits This Summer!</h1>
+      <p>Let your child discover, create and grow — safe, fun & unforgettable.</p>
+      <div class="hero-ctas">
+        <a class="btn primary" href="#contact">Join Now</a>
+        <a class="btn outline" href="#about">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about section">
+    <div class="container about-flex">
+      <div class="about-text">
+        <h2>About FunShala</h2>
+        <p>FunShala is a joyful summer camp focusing on play-based learning, teamwork and creativity. We design daily activities for ages 3–12 that build confidence, curiosity and social skills while keeping safety and fun at the center.</p>
+        <ul class="about-features">
+          <li><i class="fa-solid fa-check-circle"></i> Certified instructors</li>
+          <li><i class="fa-solid fa-check-circle"></i> Safe & secure campus</li>
+          <li><i class="fa-solid fa-check-circle"></i> Flexible timings</li>
+        </ul>
+      </div>
+
+      <div class="about-media">
+        <img src="i.png" alt="Kids having fun">
+        <a class="btn ppt-btn" href="https://docs.google.com/presentation/d/1fHee7pwvAA0mZnVTdwSQQuKa7nrnpAVE-kJSDXFm24c/edit?usp=sharing" target="_blank" rel="noopener">Know More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section id="why" class="why section">
+    <div class="container">
+      <h2>Why Choose FunShala?</h2>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="emoji">🎨</div>
+          <h3>Creative Curriculum</h3>
+          <p>Play-based lessons that spark imagination.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="emoji">🛡️</div>
+          <h3>Safe Environment</h3>
+          <p>Strict safety protocols and secure premises.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="emoji">🤝</div>
+          <h3>Community</h3>
+          <p>Small groups, strong friendships, and social learning.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="emoji">🏆</div>
+          <h3>Qualified Staff</h3>
+          <p>Experienced teachers and activity leaders.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- ACTIVITIES + TESTIMONIALS -->
+<section id="activities" class="activities section">
+  <div class="container">
+
+    <!-- testimonials below -->
+    <h2 style="margin-top:36px;">Testimonials</h2>
+    <div class="test-carousel">
+      <div class="carousel-track">
+        <!-- Add your real images here -->
+        <img src="img1.jpg" alt="Happy Kids">
+        <img src="img2.jpg" alt="Fun Activity">
+        <img src="img3.jpg" alt="Learning Time">
+        <img src="img4.jpg" alt="Outdoor Fun">
+        <img src="img5.jpg" alt="Craft Time">
+
+        <!-- Duplicate for infinite loop -->
+        <img src="img6.jpg" alt="Happy Kids">
+        <img src="img7.jpg" alt="Fun Activity">
+        <img src="img8.jpg" alt="Learning Time">
+        <img src="img9.jpg" alt="Outdoor Fun">
+        <img src="img10.jpg" alt="Craft Time">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- CONTACT (Google Form embedded) -->
+  <section id="contact" class="contact section">
+    <div class="container contact-grid">
+      <div class="contact-left">
+        <h2>Contact Us</h2>
+        <p>Have a question or want to register? Fill the quick form and we'll get back to you.</p>
+        <ul class="contact-info">
+          <li><a href="tel:+918591856852"><i class="fa fa-phone"></i> +91 8591856852</a></li>
+          <li><a href="mailto:funshala2@gmail.com"><i class="fa fa-envelope"></i> funshala2@gmail.com</a></li>
+          <li><a href="https://instagram.com/funshala2" class="social"><i class="fab fa-instagram"></i> @funshala2</a></li>
+          <li><i class="fa fa-location-dot"></i>Thane West, Mumbai, 400606</li>
+        </ul>
+      </div>
+
+      <div class="contact-right">
+        <!-- right-side image + button to lead to google form -->
+        <div class="contact-image-wrap">
+          <img src="j.png" alt="Contact emoji">
+          <a class="btn primary big" href="https://docs.google.com/forms/d/e/1FAIpQLScNfOQ44DerPYrI4by2V0eOEpKyoEe-ZREIS0gHvM2e-yMviw/viewform?embedded=true"  target="_blank" rel="noopener">Open Registration Form</a>
+        </div>
+      
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="logo.jpg" alt="logo small" class="footer-logo">
+        <p>FunShala Summer Camp — Where learning meets play.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="tel:+918591856852"><i class="fa fa-phone"></i> +91 8591856852</a></p>
+        <p><a href="mailto:funshala2@gmail.com"><i class="fa fa-envelope"></i> funshala2@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <a href="https://instagram.com/funshala2" class="social"><i class="fab fa-instagram"></i> @funshala2</a><br>
+        <a href="#" class="social"><i class="fab fa-facebook"></i> FunShala</a>
+      </div>
+      <div>
+        <h4>Address</h4>
+        <p>Thane West, Mumbai, 400606</p>
+      </div>
+    </div>
+    <div class="copyright">© 2025 FunShala Summer Camp</div>
+  </footer>
+
+  <!-- Main JS -->
+  <script src="script.js"></script>
+</body>
+</html>

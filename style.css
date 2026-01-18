@@ -1,0 +1,223 @@
+/* ========== Colors used (do not change global fonts/colors per your request) ========== */
+/* white navbar, blue/pink/green/orange accents used below where needed */
+
+/* Global */
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+:root{
+  --primary:#00a8f3;   /* blue */
+  --accent:#ff4081;    /* pink */
+  --accent2:#ffa726;   /* orange */
+  --green:#66bb6a;
+  --white:#ffffff;
+  --muted:#f5f7fa;
+  --text:#333;
+  --container:1100px;
+}
+body{font-family:'Poppins',sans-serif;color:var(--text);background:var(--white);line-height:1.5}
+
+/* NAVBAR */
+.navbar{background:var(--white);position:sticky;top:0;z-index:999;border-bottom:1px solid rgba(0,0,0,0.04)}
+.nav-inner{max-width:var(--container);margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px}
+.logo-wrap{display:flex;align-items:center;gap:12px}
+.logo{height:60px;display:block} /* circular logo file should be already circular/transparent so it blends */
+.menu-toggle{display:none;background:transparent;border:0;font-size:20px;color:var(--text);cursor:pointer;padding:6px}
+.nav-links ul{display:flex;gap:22px;list-style:none}
+.nav-links a{display:inline-flex;align-items:center;gap:8px;color:var(--text);text-decoration:none;font-weight:600;padding:8px}
+.nav-links a:hover{color:var(--accent)}
+
+/* HERO */
+.hero{position:relative;height:85vh;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hero-slides{position:absolute;inset:0;height:100%;width:100%}
+.hero-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease-in-out;transform:scale(1.03)}
+.hero-slide.active{opacity:1;transform:scale(1)}
+.hero-content{position:relative;z-index:5;text-align:center;max-width:1100px;padding:28px;color:var(--white)}
+.hero-content h1{font-size:2.6rem;color:var(--white);margin-bottom:12px;text-shadow:0 6px 20px rgba(0,0,0,0.25)}
+.hero-content p{font-size:1.05rem;color:rgba(255,255,255,0.95);margin-bottom:18px}
+.hero-ctas{
+  display:flex;
+  gap:12px;
+  align-items:center;
+  justify-content:center;
+}
+.btn{display:inline-block;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:700}
+.btn.primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(255,64,129,0.16)}
+.btn.primary.big{padding:14px 24px;font-size:1.05rem}
+.btn.outline{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(255,64,129,0.16)}
+
+
+/* ABOUT */
+.section{padding:64px 20px}
+.container{max-width:var(--container);margin:0 auto;padding:0 16px}
+.about-flex{display:flex;gap:32px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.about-text{flex:1 1 48%}
+.about-text h2{color:var(--primary);font-size:1.9rem;margin-bottom:12px}
+.about-text p{color:#444;margin-bottom:14px}
+.about-features{list-style:none;padding-left:0;display:grid;grid-template-columns:repeat(1,1fr);gap:8px}
+.about-features li{margin:6px 0}
+.about-media{flex:1 1 44%;position:relative}
+.about-media img{width:100%;height:auto;border-radius:12px;display:block;box-shadow:0 10px 30px rgba(0,0,0,0.12)}
+.ppt-btn{position:absolute;left:200px;top:220px;background:var(--accent);color:#fff;padding:10px 14px;border-radius:999px;font-weight:700;text-decoration:none;box-shadow:0 6px 18px rgba(255,64,129,0.16)}
+
+/* WHY CHOOSE US */
+.why{background:linear-gradient(180deg,var(--muted),#fff);padding-top:36px;padding-bottom:36px}
+.why h2{text-align:center;color:var(--primary);margin-bottom:18px}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1100px;margin:0 auto}
+.why-card{background:#fff;border-radius:14px;padding:24px;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,0.06);transition:transform .35s}
+.why-card:hover{transform:translateY(-6px)}
+.emoji{font-size:44px;margin-bottom:12px;display:inline-block;transition:transform .5s}
+.why-card:hover .emoji{transform:rotate(-12deg) scale(1.06)}
+.why-card h3{margin-bottom:8px;color:var(--text)}
+
+/* ACTIVITIES */
+.activities h2{text-align:center;color:var(--primary);margin-bottom:18px}
+.activities-carousel{position:relative;max-width:980px;margin:0 auto;border-radius:12px;overflow:hidden}
+.activity-slide{position:absolute;inset:0;opacity:0;transition:opacity 0.9s ease-in-out,transform 0.9s;display:flex;align-items:flex-end;justify-content:center}
+.activity-slide.active{opacity:1;transform:translateY(0)}
+.activity-slide img{width:100%;height:420px;object-fit:cover;display:block}
+.activity-caption{position:absolute;left:28px;bottom:26px;background:rgba(0,0,0,0.45);color:#fff;padding:10px 16px;border-radius:999px;font-weight:700}
+.carousel-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.85);border:0;padding:10px;border-radius:50%;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,0.12)}
+.carousel-btn.prev{left:12px}
+.carousel-btn.next{right:12px}
+
+/* TESTIMONIALS */
+.test-carousel {
+  width: 100%;
+  margin: 40px 0 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.test-carousel .carousel-track {
+  display: flex;
+  gap: 28px;
+  animation: testimonialScroll 40s linear infinite;
+  width: max-content; /* ensures it stretches horizontally */
+}
+
+.test-carousel img {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  flex-shrink: 0; /* prevents shrinking */
+}
+
+.test-carousel img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 24px rgba(255, 105, 180, 0.4);
+}
+@keyframes testimonialScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.contact-left h2{color:var(--primary);margin-bottom:8px}
+.contact-info{list-style:none;padding-left:0;margin-top:12px}
+.contact-info li{margin:10px 0;color:#444;font-weight:600}
+.contact-right .contact-image-wrap{display:flex;flex-direction:column;align-items:center;gap:14px}
+.contact-image-wrap img{width:180px;height:180px;object-fit:contain}
+.form-embed{margin-top:14px;border-radius:10px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,0.08)}
+.contact-info a{
+  color:#444;
+  text-decoration:none;
+  font-weight:600;
+}
+.contact-info a:hover{
+  color:var(--primary);
+}
+.contact-info i{
+  margin-right:8px;
+}
+
+
+/* FOOTER */
+.footer{background:var(--primary);color:#fff;padding:28px 0;margin-top:36px}
+.footer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:var(--container);margin:0 auto;padding:0 16px}
+.footer-logo{height:48px;margin-bottom:8px}
+.footer a{color:#fff;text-decoration:none}
+.copyright{text-align:center;padding:12px;border-top:1px solid rgba(255,255,255,0.06);margin-top:18px}
+
+/* RESPONSIVE */
+@media (max-width:1080px){
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-links{display:none}
+  .menu-toggle{display:block}
+  .hero-content{text-align:center;padding:18px}
+  .hero-content h1{font-size:2rem}
+  .activity-slide img{height:260px}
+  .contact-grid{grid-template-columns:1fr}
+  .about-flex{flex-direction:column}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .why-grid{grid-template-columns:1fr}
+  .hero-content h1{font-size:1.5rem}
+  .hero-content p{font-size:0.95rem}
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .test-carousel img {
+    width: 160px;
+    height: 160px;
+  }
+}
+
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;
+    top:72px;
+    left:0;
+    width:100%;
+    background:#fff;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    border-top:1px solid rgba(0,0,0,0.05);
+  }
+
+  .nav-links ul{
+    flex-direction:column;
+    gap:0;
+    padding:12px 0;
+  }
+
+  .nav-links li{
+    text-align:center;
+  }
+
+  .nav-links a{
+    display:block;
+    padding:12px;
+  }
+}
+  
+@media (max-width:768px){
+  .hero-ctas{
+    flex-direction:column;
+  }
+}
+
+@media (max-width:768px){
+  .ppt-btn{
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+  }
+}
+@media (max-width:768px){
+  .contact-image-wrap{
+    text-align:center;
+  }
+}
